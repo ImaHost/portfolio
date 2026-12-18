@@ -4,7 +4,7 @@
 |---|---|
 | 기간 | 2024.03 – 2026.01 (주 투입 2024.03–09 · 2025.04–08, 이후 보안 조치) |
 | 제품 | 성능 테스트·기능 테스트·Lighthouse·Mock API·코드 빌더를 한 포털에서 쓰는 **SaaS형 테스트 플랫폼**. 고객사가 워크스페이스·프로젝트 단위로 가입해 쓰고, 계약 크레딧(횟수·시간)만큼 테스트를 실행 |
-| 역할 | 프론트엔드 개발 — 포털 전반의 화면 구현(커밋 366건), Lighthouse 서버 일부 |
+| 역할 | 프론트엔드 개발 — 포털 전반의 화면 구현(커밋 366건), 여러 화면이 함께 쓰는 공통 컴포넌트(시나리오·플랜·스케줄 선택), 클라우드 보안 인증(CSAP) 점검 조치, Lighthouse 서버 일부 |
 | 스택 | React 18 · TypeScript · Next.js 14 · MUI · ApexCharts · Keycloak(OIDC) · Node.js(Lighthouse 서버) · Docker · Kubernetes 배포 |
 
 > ▶ [시연 보기](https://imahost.github.io/portfolio/demo/#txhub-portal) — 성능 테스트 흐름(시나리오 → 플랜 → 스케줄 → 결과 → 대시보드)을 재구성한 시연이 브라우저에서 재생됩니다.
